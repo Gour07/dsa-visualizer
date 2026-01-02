@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Linked List Data Structure</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">DSA Visualizer</div>
+        <ul class="nav-links">
+            <li><a href="stack.html">Stack</a></li>
+            <li><a href="queue.html">Queue</a></li>
+            <li><a href="array.html">Array</a></li>
+            <li><a href="linkedlist.html">Linked List</a></li>
+            <li><a href="tree.html">Tree</a></li>
+            <li><a href="bst.html">BST</a></li>
+            <li><a href="graph.html">Graph</a></li>
+        </ul>
+    </nav>
+    <!-- TITLE -->
+    <h1>Linked List Data Structure</h1>
+
+    <!-- DEFINITION -->
+    <p class="definition">
+        A <strong>Linked List</strong> is a linear data structure where elements
+        are stored in <strong>nodes</strong>.
+        Each node contains <strong>data</strong> and a reference (link) to the next node.
+    </p>
+
+    <!-- VISUALIZATION -->
+    <h2>Linked List Visualization</h2>
+
+    <div class="linkedlist-container" id="list"></div>
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter value">
+        <button onclick="insert()">Insert</button>
+        <button onclick="remove()">Delete</button>
+    </div>
+
+    <p id="status"></p>
+
+    <!-- OPERATIONS -->
+    <h2>Operations</h2>
+    <ul>
+        <li><strong>Insertion:</strong> Add node at the end of the list.</li>
+        <li><strong>Deletion:</strong> Remove last node.</li>
+        <li><strong>Traversal:</strong> Visit nodes sequentially.</li>
+        <li><strong>Search:</strong> Find a value by traversing.</li>
+    </ul>
+
+    <!-- TIME COMPLEXITY -->
+    <h2>Time Complexity</h2>
+    <table>
+        <tr>
+            <th>Operation</th>
+            <th>Time Complexity</th>
+        </tr>
+        <tr>
+            <td>Insertion (end)</td>
+            <td>O(n)</td>
+        </tr>
+        <tr>
+            <td>Deletion (end)</td>
+            <td>O(n)</td>
+        </tr>
+        <tr>
+            <td>Traversal</td>
+            <td>O(n)</td>
+        </tr>
+    </table>
+
+    <!-- CODE TABS -->
+    <h2>Code Example</h2>
+
+    <div class="code-tabs">
+        <button class="tab-btn active" onclick="showCode('python')">Python</button>
+        <button class="tab-btn" onclick="showCode('c')">C</button>
+        <button class="tab-btn" onclick="showCode('java')">Java</button>
+    </div>
+
+    <div class="code-content">
+
+        <pre id="python" class="code-block active">
+class Node:
+    def __init__(self, data):
+        self.data = data
+        self.next = None
+</pre>
+
+        <pre id="c" class="code-block">
+struct Node {
+    int data;
+    struct Node* next;
+};
+</pre>
+
+        <pre id="java" class="code-block">
+class Node {
+    int data;
+    Node next;
+}
+</pre>
+
+    </div>
+
+    <!-- INTERVIEW QUESTIONS -->
+    <h2>Common Interview Questions</h2>
+    <ul>
+        <li>Difference between array and linked list?</li>
+        <li>Why linked list insertion is easier?</li>
+        <li>What is a node?</li>
+        <li>Types of linked list?</li>
+    </ul>
+
+    <!-- SCRIPT -->
+    <script src="js/linkedlist.js"></script>
+</body>
+<script>
+    const links = document.querySelectorAll(".nav-links a");
+    links.forEach(link => {
+        if (link.href === window.location.href) {
+            link.classList.add("active");
+        }
+    });
+</script>
+
+</html>

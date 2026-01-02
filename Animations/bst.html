@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Binary Search Tree</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">DSA Visualizer</div>
+        <ul class="nav-links">
+            <li><a href="stack.html">Stack</a></li>
+            <li><a href="queue.html">Queue</a></li>
+            <li><a href="array.html">Array</a></li>
+            <li><a href="linkedlist.html">Linked List</a></li>
+            <li><a href="bst.html">BST</a></li>
+            <li><a href="graph.html">Graph</a></li>
+        </ul>
+    </nav>
+
+    <h1>Binary Search Tree (BST)</h1>
+
+    <p class="definition">
+        A <strong>Binary Search Tree</strong> stores data such that:<br>
+        Smaller → Left | Bigger → Right
+    </p>
+
+    <h2>BST Visualization (Up to Level 3)</h2>
+
+    <div class="bst-tree">
+
+        <!-- LEVEL 0 : ROOT -->
+        <div class="bst-level">
+            <div class="bst-node">
+                <div class="bst-data" id="n0">ROOT</div>
+                <div class="bst-pointers">
+                    <div class="ptr">L</div>
+                    <div class="ptr">R</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LEVEL 1 -->
+        <div class="bst-level">
+            <div class="bst-node">
+                <div class="bst-data" id="n1">L</div>
+                <div class="bst-pointers">
+                    <div class="ptr">L</div>
+                    <div class="ptr">R</div>
+                </div>
+            </div>
+
+            <div class="bst-node">
+                <div class="bst-data" id="n2">R</div>
+                <div class="bst-pointers">
+                    <div class="ptr">L</div>
+                    <div class="ptr">R</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LEVEL 2 -->
+        <div class="bst-level">
+            <div class="bst-node">
+                <div class="bst-data" id="n3">L</div>
+            </div>
+            <div class="bst-node">
+                <div class="bst-data" id="n4">R</div>
+            </div>
+            <div class="bst-node">
+                <div class="bst-data" id="n5">L</div>
+            </div>
+            <div class="bst-node">
+                <div class="bst-data" id="n6">R</div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter value">
+        <button onclick="insert()">Insert</button>
+    </div>
+
+    <p id="status"></p>
+
+    <h2>Key Idea</h2>
+    <ul>
+        <li>Compare with current node</li>
+        <li>If smaller → move LEFT</li>
+        <li>If greater → move RIGHT</li>
+    </ul>
+
+    <script src="js/bst.js"></script>
+</body>
+<script>
+    const links = document.querySelectorAll(".nav-links a");
+    links.forEach(link => {
+        if (link.href === window.location.href) {
+            link.classList.add("active");
+        }
+    });
+</script>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Array Data Structure</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">DSA Visualizer</div>
+        <ul class="nav-links">
+            <li><a href="stack.html">Stack</a></li>
+            <li><a href="queue.html">Queue</a></li>
+            <li><a href="array.html">Array</a></li>
+            <li><a href="linkedlist.html">Linked List</a></li>
+            <li><a href="tree.html">Tree</a></li>
+            <li><a href="bst.html">BST</a></li>
+            <li><a href="graph.html">Graph</a></li>
+        </ul>
+    </nav>
+
+    <!-- TITLE -->
+    <h1>Array Data Structure</h1>
+
+    <!-- DEFINITION -->
+    <p class="definition">
+        An <strong>Array</strong> is a linear data structure that stores elements
+        in <strong>contiguous memory locations</strong>.
+        Each element is accessed using an <strong>index</strong>.
+    </p>
+
+    <!-- VISUALIZATION -->
+    <h2>Array Visualization</h2>
+
+    <div class="array-container" id="array"></div>
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter value">
+        <button onclick="insert()">Insert</button>
+        <button onclick="remove()">Delete</button>
+    </div>
+
+    <p id="status"></p>
+
+    <!-- OPERATIONS -->
+    <h2>Operations</h2>
+    <ul>
+        <li><strong>Insertion:</strong> Add an element at the end of the array.</li>
+        <li><strong>Deletion:</strong> Remove the last element.</li>
+        <li><strong>Access:</strong> Retrieve element using index.</li>
+        <li><strong>Traversal:</strong> Visit all elements sequentially.</li>
+    </ul>
+
+    <!-- TIME COMPLEXITY -->
+    <h2>Time Complexity</h2>
+    <table>
+        <tr>
+            <th>Operation</th>
+            <th>Time Complexity</th>
+        </tr>
+        <tr>
+            <td>Access</td>
+            <td>O(1)</td>
+        </tr>
+        <tr>
+            <td>Insertion (end)</td>
+            <td>O(1)</td>
+        </tr>
+        <tr>
+            <td>Deletion (end)</td>
+            <td>O(1)</td>
+        </tr>
+        <tr>
+            <td>Search</td>
+            <td>O(n)</td>
+        </tr>
+    </table>
+
+    <!-- CODE TABS -->
+    <h2>Code Example</h2>
+
+    <div class="code-tabs">
+        <button class="tab-btn active" onclick="showCode('python')">Python</button>
+        <button class="tab-btn" onclick="showCode('c')">C</button>
+        <button class="tab-btn" onclick="showCode('java')">Java</button>
+    </div>
+
+    <div class="code-content">
+
+        <pre id="python" class="code-block active">
+arr = []
+
+arr.append(10)
+arr.append(20)
+
+print(arr[0])   # Access
+</pre>
+
+        <pre id="c" class="code-block">
+int arr[5] = {10, 20, 30};
+printf("%d", arr[1]);
+</pre>
+
+        <pre id="java" class="code-block">
+int[] arr = {10, 20, 30};
+System.out.println(arr[1]);
+</pre>
+
+    </div>
+
+    <!-- INTERVIEW QUESTIONS -->
+    <h2>Common Interview Questions</h2>
+    <ul>
+        <li>Why is array access O(1)?</li>
+        <li>Difference between array and linked list?</li>
+        <li>What is contiguous memory?</li>
+        <li>Why insertion in middle is costly?</li>
+    </ul>
+
+    <!-- SCRIPT -->
+    <script src="js/array.js"></script>
+</body>
+<script>
+    const links = document.querySelectorAll(".nav-links a");
+    links.forEach(link => {
+        if (link.href === window.location.href) {
+            link.classList.add("active");
+        }
+    });
+</script>
+</html>

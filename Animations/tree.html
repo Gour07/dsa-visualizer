@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Binary Tree</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-logo">DSA Visualizer</div>
+        <ul class="nav-links">
+            <li><a href="stack.html">Stack</a></li>
+            <li><a href="queue.html">Queue</a></li>
+            <li><a href="array.html">Array</a></li>
+            <li><a href="linkedlist.html">Linked List</a></li>
+            <li><a href="tree.html">Tree</a></li>
+            <li><a href="bst.html">BST</a></li>
+            <li><a href="graph.html">Graph</a></li>
+        </ul>
+    </nav>
+
+    <h1>Binary Tree Data Structure</h1>
+
+    <p class="definition">
+        A <strong>Binary Tree</strong> is a non-linear data structure where each node
+        can have at most <strong>two children</strong> — left and right.
+    </p>
+
+    <h2>Binary Tree Visualization</h2>
+
+    <div class="tree-container">
+        <div class="tree-node root" id="root">Root</div>
+
+        <div class="tree-level">
+            <div class="tree-node" id="left">Left</div>
+            <div class="tree-node" id="right">Right</div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <input type="number" id="value" placeholder="Enter value">
+        <button onclick="insert()">Insert</button>
+    </div>
+
+    <p id="status"></p>
+
+    <h2>Properties</h2>
+    <ul>
+        <li>Each node has at most two children</li>
+        <li>Used in hierarchical data</li>
+        <li>Traversal is recursive</li>
+    </ul>
+
+    <h2>Common Interview Questions</h2>
+    <ul>
+        <li>Difference between tree and graph?</li>
+        <li>What is height of a tree?</li>
+        <li>What is a leaf node?</li>
+    </ul>
+
+    <script src="js/tree.js"></script>
+</body>
+<script>
+    const links = document.querySelectorAll(".nav-links a");
+    links.forEach(link => {
+        if (link.href === window.location.href) {
+            link.classList.add("active");
+        }
+    });
+</script>
+</html>
